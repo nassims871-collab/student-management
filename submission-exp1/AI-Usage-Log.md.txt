@@ -1,0 +1,7 @@
+# AI Tool Usage Log — Experiment 1
+
+| Date | Tool | Stage | Key Prompt | Verification / Corrections |
+|---|---|---|---|---|
+| 2026-12-26 | ChatGPT / Copilot | Scaffolding | "Generate a Spring JDBC repository and REST controller for students table with CRUD" | Checked columns against DESCRIBE students; tested all endpoints in PowerShell |
+| 2026-12-26 | ChatGPT | SQL schema | "Create students table id, name, email unique, age, course" | Verified with DESCRIBE students |
+| 2026-12-26 | ChatGPT | Test commands | "Give Invoke-RestMethod commands for CRUD" | Fixed wrong IDs after listing data; new email to avoid 1062 |
